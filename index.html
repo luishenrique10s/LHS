@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LHS | Enterprise Data & Security Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg-deep: #05080f;
+    --bg-surface: #0f172a;
+    --accent-light: #a5c3d9;
+    --accent-main: #5b8fb9;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --border: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-deep);
+    color: var(--text-primary);
+    line-height: 1.7;
+}
+
+/* Header & Hero */
+header {
+    background: radial-gradient(circle at top right, #111e32 0%, var(--bg-deep) 70%);
+    padding: 140px 20px 100px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 15px;
+}
+
+header span {
+    background: linear-gradient(90deg, #ffffff, var(--accent-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 20px;
+    color: var(--text-secondary);
+    font-weight: 300;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 18px 45px;
+    background: var(--text-primary);
+    color: var(--bg-deep);
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.4s ease;
+}
+
+.btn-primary:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(165, 195, 217, 0.2);
+}
+
+/* Sections */
+.section {
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-label {
+    display: block;
+    text-align: center;
+    color: var(--accent-main);
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* Cards & Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--bg-surface);
+    padding: 45px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--accent-main);
+    background: #131c2f;
+}
+
+.card h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+.card h3::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--accent-main);
+    margin-right: 12px;
+    border-radius: 50%;
+}
+
+.card p {
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+/* Methodology Steps */
+.steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step-item {
+    flex: 1;
+    min-width: 200px;
+    position: relative;
+}
+
+.step-number {
+    font-size: 40px;
+    font-weight: 700;
+    color: rgba(91, 143, 185, 0.2);
+    margin-bottom: -10px;
+}
+
+.step-item h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* CTA & Footer */
+.cta {
+    background: var(--bg-surface);
+    padding: 100px 20px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+footer {
+    padding: 60px 20px;
+    text-align: center;
+    background: var(--bg-deep);
+    border-top: 1px solid var(--border);
+}
+
+.footer-info {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.footer-logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 10px;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    
+    <h1>LHS <span>Dados & Segurança</span></h1>
+    <p>Implementação de Servidores NAS, Firewall Corporativo e Estruturação Completa de Ambientes Tecnológicos para Empresas.</p>
+    <a href="https://wa.me/5564992959216" class="btn-primary">Agendar Consultoria Executiva</a>
+</header>
+
+<section class="section">
+    <span class="section-label">Segurança</span>
+    <h2>Proteção de Ativos</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Segurança de Dados</h3>
+            <p>Backup automatizado proteção continua contra falhas humanas e técnicas.</p>
+        </div>
+        <div class="card">
+            <h3>Redundancia com RAID</h3>
+            <p>Segurança contra perda de Discos.</p>
+        </div>
+        <div class="card">
+            <h3>Nuvem</h3>
+            <p>Compartilhamento seguro com acesso remoto protegido.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background: rgba(15, 23, 42, 0.4);">
+    <span class="section-label">Soluções</span>
+    <h2>Implementação de Servidores</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Servidores NAS</h3>
+            <p>Sistemas de armazenamento centralizado controle de acesso por usuário implementação com TrueNAS e Nextcloud gerenciamento avançado de dados e criação de nuvem privada corporativa com acesso remoto seguro..</p>
+        </div>
+        <div class="card">
+            <h3>Firewall Corporativo</h3>
+            <p>Proteção com VPN segura, controle de banda, segmentação VLAN, monitoramento em tempo real e bloqueio contra ameaças externas.
+               Implementação com pfSense garantindo alto nível de segurança e desempenho.</p>
+        </div>
+        <div class="card">
+            <h3>Conectividade Segura</h3>
+            <p>Arquitetura de VPN Enterprise e túneis dedicados para operações remotas de alta performance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <span class="section-label"></span>
+    <h2></h2>
+    <div class="steps">
+        <div class="step-item">
+            <div class="step-number"></div>
+            <h4></h4>
+            <p class="footer-info"></p>
+        </div>
+        <div class="step-item">
+            <div class="step-number"></div>
+            <h4></h4>
+            <p class="footer-info"></p>
+        </div>
+        <div class="step-item">
+            <div class="step-number"></div>
+            <h4></h4>
+            <p class="footer-info"></p>
+        </div>
+        <div class="step-item">
+            <div class="step-number"></div>
+            <h4></h4>
+            <p class="footer-info"></p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Pronto para elevar sua segurança?</h2>
+    <p>Nossos especialistas estão preparados para diagnosticar cenários complexos.</p>
+    <a href="https://wa.me/5564992959216" class="btn-primary">Falar com um Consultor</a>
+</section>
+
+<footer>
+  
+    <p class="footer-info">Inteligência em Dados & Segurança Cibernética Corporativa</p>
+    <p class="footer-info" style="margin-top: 20px;">📞 64 99295-9216 | 📧 lhsdadoseseguranca@outlook.com</p>
+</footer>
+
+</body>
+</html>
